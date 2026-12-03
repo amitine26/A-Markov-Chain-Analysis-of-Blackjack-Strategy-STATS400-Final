@@ -10,7 +10,7 @@
 * Camden White
 
 
-An interactive, play-money blackjack simulator built in **R and Shiny** to demonstrate the probability models introduced in *A Markov Chain Analysis of Blackjack Strategy* by Michael B. Wakin and Christopher J. Rozell (2004). This project adapts their original MATLAB Blackjack Markov Chain Toolbox into a single R script, combining playable blackjack with visual explanations of absorbing Markov chains, stationary distributions, and expected value.
+An interactive, play-money blackjack simulator built in **R and Shiny** to demonstrate the probability models introduced in *A Markov Chain Analysis of Blackjack Strategy* by Michael B. Wakin and Christopher J. Rozell (2004). This project adapts their original MATLAB Blackjack Markov Chain Toolbox into a single R script, combining playable blackjack with visual explanations of absorbing Markov chains, stationary distributions, and expected value. You can open and play the interactive blackjack simulation [here](https://anthonym-blackjack---markov-chain-lab.share.connect.posit.cloud/).
 
 **Educational use only:** All balances and wagers are simulated credits. No real money, accounts, deposits, or payouts are involved. Model estimates are not guarantees of winnings or financial advice.
 
